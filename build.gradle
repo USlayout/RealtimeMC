@@ -31,7 +31,8 @@ repositories {
 }
 
 base {
-    archivesName = mod_id
+    // Append a clear indicator that this build targets NeoForge
+    archivesName = "${mod_id}-neoforge"
 }
 
 // Mojang ships Java 21 to end users in 1.21.1, so mods should target Java 21.
